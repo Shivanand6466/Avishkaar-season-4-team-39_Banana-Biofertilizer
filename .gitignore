@@ -1,0 +1,22 @@
+# Dependencies & build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local config
+.env
+.env.*
+!.env.example
+hardware/config.h
+python-dashboard/hardware/config.h
+
+# Runtime databases & logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+.DS_Store
